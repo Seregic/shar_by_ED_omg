@@ -1,19 +1,24 @@
 def count_by_letter(words, letter):
-    k=0
-    for i in words:
-        i1 = i.lower()
-        if i1[0]==letter :
-            k+=1
-    return k
+    if len(words)>0:
+        k=0
+        letter1 = letter.lower()
+        for i in words:
+            i1 = i.lower()
+            if i1[0]==letter1 :
+                k+=1
+        return k
+    else:
+        print("Список должен быть не пустым")
+        return 0
 def longest_word(words):
     if len(words)!=0:
         max = words[0]
         for i in words :
             if len(i)>len(max):
                 max = i
+        return max
     else: 
-        return []
-    return max
+        return ""
 a = ["Море", "мост", "лес", "машина", "Маяк"]
 b = ["кот", "дом", "сон"]
 c = []
