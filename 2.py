@@ -11,7 +11,7 @@ def format_time(hour, minute, separator=":"):
         return str(hour)+separator+str(minute)
 def lesson_label(subject, hour, minute):
     return subject+" - "+format_time(hour, minute)
-print(format_time(9,5))
+print(format_time(9,7897))
 print(format_time(14, 30, separator="."))
 print(lesson_label("Информатика", 8, 15))
 print(lesson_label("Математика", 25, 10))
